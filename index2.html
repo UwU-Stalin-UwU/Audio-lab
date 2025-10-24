@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Два независимых аудиоплеера</title>
+  <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+
+  <div class="player-app" id="player1">
+    <div class="tabs">
+      <button class="tab active" data-tab="now">Сейчас играет</button>
+      <button class="tab" data-tab="list">Плейлист</button>
+    </div>
+
+    <div class="views">
+      <div class="view active view-now">
+        <div class="player">
+          <div class="cover">
+            <img src="covers/default1.jpg" alt="Обложка трека">
+          </div>
+          <div class="info">
+            <div class="title track-title">Название трека</div>
+            <div class="artist track-artist">Исполнитель</div>
+          </div>
+          <audio class="audio" preload="metadata"></audio>
+          <div class="progress">
+            <span class="current">0:00</span>
+            <input class="seek" type="range" min="0" max="100" value="0" step="0.1"/>
+            <span class="duration">0:00</span>
+          </div>
+          <div class="controls">
+            <button class="prev">⏮</button>
+            <button class="play-pause">▶︎</button>
+            <button class="next">⏭</button>
+            <input class="volume" type="range" min="0" max="1" step="0.01" value="0.8"/>
+            <button class="shuffle">🔀</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="view view-list">
+        <div class="playlist">
+          <ul class="playlist-list"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="player-app" id="player2">
+    <div class="tabs">
+      <button class="tab active" data-tab="now">Сейчас играет</button>
+      <button class="tab" data-tab="list">Плейлист</button>
+    </div>
+
+    <div class="views">
+      <div class="view active view-now">
+        <div class="player">
+          <div class="cover">
+            <img src="covers/default2.jpg" alt="Обложка трека">
+          </div>
+          <div class="info">
+            <div class="title track-title">Название трека</div>
+            <div class="artist track-artist">Исполнитель</div>
+          </div>
+          <audio class="audio" preload="metadata"></audio>
+          <div class="progress">
+            <span class="current">0:00</span>
+            <input class="seek" type="range" min="0" max="100" value="0" step="0.1"/>
+            <span class="duration">0:00</span>
+          </div>
+          <div class="controls">
+            <button class="prev">⏮</button>
+            <button class="play-pause">▶︎</button>
+            <button class="next">⏭</button>
+            <input class="volume" type="range" min="0" max="1" step="0.01" value="0.8"/>
+            <button class="shuffle">🔀</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="view view-list">
+        <div class="playlist">
+          <ul class="playlist-list"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script4.js"></script>
+</body>
+</html>

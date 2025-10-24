@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Музыкальный плеер</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="tabs">
+      <button class="tab active" data-tab="player">Сейчас играет</button>
+      <button class="tab" data-tab="playlist">Плейлист</button>
+    </div>
+
+    <div class="views">
+      <div class="view active" id="player">
+        <div class="player">
+          <div class="cover">
+            <img src="cover.jpg" alt="Обложка трека">
+          </div>
+          <div class="info">
+            <div class="title" id="track-title">Название трека</div>
+            <div class="artist" id="track-artist">Исполнитель</div>
+          </div>
+          <audio id="audio" preload="metadata"></audio>
+          <div class="progress">
+            <span id="current">0:00</span>
+            <input id="seek" type="range" min="0" max="100" value="0" step="0.1"/>
+            <span id="duration">0:00</span>
+          </div>
+          <div class="controls">
+            <button id="prev">⏮</button>
+            <button id="play-pause">▶︎</button>
+            <button id="next">⏭</button>
+            <input id="volume" class="volume" type="range" min="0" max="1" step="0.01" value="0.8"/>
+            <button id="shuffle">🔀</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="view" id="playlist">
+        <div class="playlist">
+          <ul id="playlist-list"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script3.js"></script>
+</body>
+</html>
