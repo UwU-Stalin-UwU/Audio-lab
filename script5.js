@@ -1,6 +1,3 @@
-// Готовый скрипт: работает исходный плеер (класс Player) и модальное окно для создания нового плеера.
-// ВАЖНО: я заменил в примере плейлисты на нейтральные названия и исполнителей.
-
 class Player {
     constructor(root, playlist) {
       this.root = root;
@@ -189,7 +186,6 @@ class Player {
     }
   }
   
-  // Инициализация существующих двух плееров (заменены нейтральные данные)
   const playlistA = [
     {src: 'audiofiles/Nigga Rap - (BassBoosted).mp3', title: 'Nigga Rap', artist: 'F*cking niggers', cover: 'covers/GOOOOOOOOAL_001.webp'},
     {src: 'audiofiles/its-rucka-im-osama-part-4.mp3', title: 'Osama', artist: 'Ruka ruka', cover: 'covers/osama.jpg'},
@@ -205,7 +201,6 @@ class Player {
   const player1 = new Player(document.getElementById('player1'), playlistA);
   const player2 = new Player(document.getElementById('player2'), playlistB);
   
-  // Логика модального окна и создания нового плеера
   document.addEventListener('DOMContentLoaded', () => {
     const createBtn = document.getElementById('create-player-btn');
     const modal = document.getElementById('create-player-modal');
@@ -213,15 +208,13 @@ class Player {
     const form = document.getElementById('new-player-form');
     const playersContainer = document.getElementById('players-container');
   
-    let playerCount = 2; // уже есть player1 и player2
+    let playerCount = 2; 
   
-    // Открыть модалку
     createBtn.addEventListener('click', () => {
       modal.setAttribute('aria-hidden', 'false');
       modal.style.display = 'block';
     });
   
-    // Закрыть модалку
     const hideModal = () => {
       modal.setAttribute('aria-hidden', 'true');
       modal.style.display = 'none';
@@ -231,8 +224,7 @@ class Player {
     window.addEventListener('click', (e) => {
       if (e.target === modal) hideModal();
     });
-  
-    // Создание нового плеера из формы
+
     form.addEventListener('submit', (e) => {
       e.preventDefault();
   
@@ -249,7 +241,6 @@ class Player {
       playerCount++;
       const newPlayerId = 'player' + playerCount;
   
-      // Разметка нового плеера
       const playerHTML = `
         <div class="player-app" id="${newPlayerId}">
           <div class="tabs">
@@ -292,7 +283,6 @@ class Player {
   
       playersContainer.insertAdjacentHTML('beforeend', playerHTML);
   
-      // Инициализация нового независимого плеера с введённым треком
       const newPlayerRoot = document.getElementById(newPlayerId);
       const newPlaylist = [{ src, title, artist, cover }];
       new Player(newPlayerRoot, newPlaylist);

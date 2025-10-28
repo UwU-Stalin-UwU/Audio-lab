@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap');
 
-/* Базовые стили страницы */
 body {
   margin: 0;
   padding: 40px;
@@ -13,7 +12,6 @@ body {
   gap: 40px;
 }
 
-/* Кнопка создания плеера */
 .create-player-btn {
   background: #2a3140;
   color: #eaeef3;
@@ -33,7 +31,6 @@ body {
   transform: translateY(1px);
 }
 
-/* Контейнер плееров */
 #players-container {
   display: flex;
   flex-wrap: wrap;
@@ -41,12 +38,10 @@ body {
   justify-content: center;
 }
 
-/* Карточка плеера */
 .player-app {
   width: 360px;
 }
 
-/* Табы */
 .tabs {
   display: flex;
   gap: 8px;
@@ -67,7 +62,6 @@ body {
   background: #2a3140;
 }
 
-/* Вьюхи */
 .views .view {
   display: none;
 }
@@ -75,7 +69,6 @@ body {
   display: block;
 }
 
-/* Плеер */
 .player {
   background: #1b1f24;
   border-radius: 14px;
@@ -99,7 +92,6 @@ body {
   margin-bottom: 16px;
 }
 
-/* Прогресс */
 .progress {
   display: flex;
   align-items: center;
@@ -135,7 +127,6 @@ body {
   border: none;
 }
 
-/* Контролы */
 .controls {
   display: flex;
   justify-content: center;
@@ -159,7 +150,6 @@ button:active {
   transform: translateY(1px);
 }
 
-/* Громкость */
 .volume {
   width: 80px;
   height: 6px;
@@ -184,7 +174,6 @@ button:active {
   border: none;
 }
 
-/* Плейлист */
 .playlist {
   background: #1b1f24;
   border-radius: 14px;
@@ -239,13 +228,12 @@ button:active {
   background: rgba(79, 140, 255, 0.12);
 }
 
-/* Модалка */
 .modal {
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.55);
   backdrop-filter: blur(2px);
-  display: none; /* будет включаться скриптом */
+  display: none; 
   align-items: center;
   justify-content: center;
   z-index: 1000;
@@ -278,7 +266,6 @@ button:active {
   background: #364055;
 }
 
-/* Форма внутри модалки */
 form#new-player-form {
   display: grid;
   gap: 14px;
@@ -317,7 +304,6 @@ input[type="url"]:focus {
   box-shadow: 0 0 0 3px rgba(79,140,255,0.2);
 }
 
-/* Кнопки формы */
 .form-actions {
   display: flex;
   gap: 10px;
@@ -339,13 +325,11 @@ input[type="url"]:focus {
   background: #364055;
 }
 
-/* Дополнительные треки (если добавлять динамически) */
 .extra-tracks {
   display: grid;
   gap: 12px;
 }
 
-/* Адаптивность */
 @media (max-width: 480px) {
   body {
     padding: 24px;
